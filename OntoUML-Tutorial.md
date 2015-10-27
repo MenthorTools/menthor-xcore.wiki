@@ -2,7 +2,11 @@
 
 Welcome to Menthor's OntoUML tutorial.
 
-Our goal in this tutorial is to present, in a simplified and illustrated way, OntoUML's theoretical basis, so you can start building your models right away. Notice that we will _not_ cover tool support here - for that, access our tutorials in the [Menthor Knowledge Base](http://www.menthor.net/knowledge-base.html). 
+Our goal in this tutorial is to present, in a simplified and illustrated way, OntoUML's theoretical basis, so you can start building your models right away. 
+
+Before we present the language's constructs, we revist present some fundamental ontological concepts, like rigidity and identity. In the sequence, we stat, how they occur in each OntoUML stereotype
+
+Notice that we will _not_ cover tool support here - for that, access our tutorials in the [Menthor Knowledge Base](http://www.menthor.net/knowledge-base.html). 
 
 The outline of the tutorial is:
 
@@ -30,6 +34,11 @@ The outline of the tutorial is:
     2. Collective
     3. Quantity
 5. Intrinsic Properties
+    1. Mode
+    2. Quality
+6. Events
+7. Powertypes
+
 
 
 
