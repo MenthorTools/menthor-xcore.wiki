@@ -11,7 +11,7 @@ Notice that we will _not_ cover tool support here - for that, access our tutoria
 The outline of the tutorial is:
 
 1. Theoretical Foundations
-    1. Class x Individuals
+    1. [Classes and Individuals](https://github.com/MenthorTools/ontouml/wiki/Classes-and-Individuals)
     2. Rigidity
     3. Identity
     4. Dependency
