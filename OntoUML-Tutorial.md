@@ -1,0 +1,38 @@
+# OntoUML Tutorial
+
+Welcome to Menthor's OntoUML tutorial.
+
+Our goal in this tutorial is to present, in a simplified and illustrated way, OntoUML's theoretical basis, so you can start building your models right away. Notice that we will _not_ cover tool support here - for that, access our tutorials in the [Menthor Knowledge Base](http://www.menthor.net/knowledge-base.html). 
+
+The outline of the tutorial is:
+
+1. Theoretical Foundations
+    1. Class x Individuals
+    2. Rigidity
+    3. Identity
+    4. Dependency
+    5. Objects x Events
+2. Core Class Stereotypes
+    1. Kind
+    2. Subkind
+    3. Role
+    4. Phase
+    5. Category
+    6. RoleMixin
+    7. Mixin
+    8. Relator
+3. Core Relation Stereotypes
+    1. Formal
+    2. Mediation
+    3. Material and Derivation
+4. Part-Whole Relations
+    1. Functional Complex
+    2. Collective
+    3. Quantity
+5. Intrinsic Properties
+
+
+
+
+
+
