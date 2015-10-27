@@ -10,6 +10,8 @@ Now let's consider you and me.  I am individual. And so are you. If you are read
 
 In OntoUML, we represent classes as boxes, just like in UML. Every class must have a name and a stereotype, as depicted in the figure below:
 
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/types-examples.png)
+
 Now, let's see some other examples of types and individuals them:
 
 * **Person**: Bill Gates, Linus Torvalds, Barack Obama, Steve Jobs, Alan Turing, Messi
@@ -22,6 +24,14 @@ If you pay close attention on the list, you will see that we included Messi's na
 
 Whenever we refer to the term **extension of a type**, we mean every individual that instantiates that type in a particular instant of time. As an example, let's assume that the type Web Browser. Last year, we could say that its extension contained 5 individuals: Chrome, Internet Explorer, Safari, Firefox, Opera. This year, however, after Microsoft Edge's release, the extension of Browser grew by 1.
 
-Whenever the extension of a type is always included in the extension of another type, we say that the former is a subtype of the latter. To represent this constraint in OntoUML models, we use the **generalization** relation, as shown in the figure below:
+Whenever the extension of a type is always included in the extension of another type, we say that the former is a subtype of the latter. To represent this constraint in OntoUML models, we use the **generalization** (some people call it **specialization** instead) relation. We find countless examples of type specializations:
+
+* Doctor, Student and Child are subtypes of Person
+* Table, Mouse and Ball are subtypes of Object
+* Fridge, Stove and Microwave are subtypes of Appliance 
+
+We represent generalizations are lines with arrow heads on the end connected to the super-type, as shown in the figure below:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/generalization.png)
 
 When we build a model in OntoUML we are formally defining types by specifying the characteristics they impose on their instances.
