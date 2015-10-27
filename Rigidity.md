@@ -16,6 +16,8 @@ Other examples of rigid types are: Person, Car, Band, Apple, Country and Company
 
 List of rigid stereotypes: «Category», «Collective», «Kind», «Mode», «Quality», «Quantity», «Relator», and «Subkind». 
 
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rigid-examples.png)
+
 Now, let's focus solely on the type Puppy. By looking at the pictures, we can see that Rex used to be a puppy, but stopped being one after he grew older. Just like Rex, every other dog was once a puppy or will cease to be one someday.
 
 If every individual that instantiate a given type in a particular time can cease to do so and still exists, then we call that type **ANTI-RIGID**. 
@@ -24,5 +26,6 @@ Examples of anti-rigid types are: Student, Employee, Spouse, Elder, Living Perso
 
 List of anti-rigid stereotypes: «Role», «Phase» and «RoleMixin»
 
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/antirigid-exampels.png)
 
 
