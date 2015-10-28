@@ -1,5 +1,15 @@
 # Role
 
+### Overview
+
+**Provides Identity:** No<br>
+**Identity Principle:** Single<br>
+**Rigidity:** Anti-rigid<br>
+**Dependency:** Relationally Dependent<br>
+**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
+
+### Definition
+
 A **«Role»** is a construct used to represent **anti-rigid** specializations of identity providers («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») that are instantiated in relational contexts. All instances of a particular Role must follow the same identity principle.
 
 Here are some examples of roles:
@@ -49,11 +59,3 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 **EX3:** Fragment of the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/6461429_orig.png) 
-
-### Overview
-
-**Provides Identity:** No<br>
-**Identity Principle:** Single<br>
-**Rigidity:** Anti-rigid<br>
-**Dependency:** Relationally Dependent<br>
-**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
