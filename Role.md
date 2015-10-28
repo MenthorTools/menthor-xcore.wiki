@@ -5,7 +5,7 @@
 **Provides Identity:** No<br>
 **Identity Principle:** Single<br>
 **Rigidity:** Anti-rigid<br>
-**Dependency:** Relationally Dependent<br>
+**Dependency:** Mandatory<br>
 **Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
 **Allowed Subtypes:** «Role»<br>
 **Forbidden Associations:** «Structuration»<br>
