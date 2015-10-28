@@ -36,8 +36,6 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 **Q2:** Can a «Role» be used to specialize another «Role»?<br>
 **A2:** Yes, there is no restriction regarding it. Again, take care when doing so. Since the language only require at least one indirect dependency for a «Role», you might forget to define additional dependencies for the sub-types.
 
-
-
 ### Usage Examples
 
 **EX1:** Conceptual model about roles in the Catholic clergy ([see more](http://www.menthor.net/clergy.html)):
@@ -51,3 +49,11 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 **EX3:** Fragment of the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/6461429_orig.png) 
+
+### Overview
+
+**Provides Identity:** No
+**Identity Principle:** Single 
+**Rigidity:** Anti-rigid
+**Dependency:** Relationally Dependent
+**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»
