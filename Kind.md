@@ -16,7 +16,7 @@ Rules for using kinds:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-2.png)
 
-Common questions: 
+## Common questions: 
 
 **Q1:** If a «Kind» is relationally independent, does that mean we cannot define relations for theses types?<br>
 **A1:** No! When we say that a «Kind» is relationally independent, we mean that it does not necessarily require a relation to be defined, like a «Role» does. Here is an example in which a «Kind» has a dependency.
