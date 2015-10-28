@@ -8,9 +8,7 @@
 **Dependency:** Relationally Dependent<br>
 **Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
 **Allowed Subtypes:** «Role»<br>
-**Allowed Associations*:** All but «Structuration»<br>
-
-\* Particular relation constraints might apply.
+**Forbidden Associations:** «Structuration»<br>
 
 ### Definition
 
