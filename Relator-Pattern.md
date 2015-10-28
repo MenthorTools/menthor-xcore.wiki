@@ -6,8 +6,8 @@
 
 ### Example
 
-**EX1:**
+* **EX1:** <br>
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/pattern-relator-example.png)
 
-**EX2:**
+* **EX2:** <br>
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/pattern-relator-example-2.png)
