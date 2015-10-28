@@ -21,5 +21,7 @@ Common questions:
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/8851946_orig.png)
 
+This example was extracted from the Software Requirements Reference Ontology (SRRO). Click [here](http://www.menthor.net/srro.html) to take a look at it.
+
 Usage of the «Kind» stereotype in real models:
 
