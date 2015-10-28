@@ -30,7 +30,7 @@ The last important fact about identity principle is that every individual must h
 
 So, what is the identity principle for a person? One's fingerprint, iris pattern, DNA? Well, it is really hard to define it, even though we know it is there. What we can "touch" are what's called the **identity conditions**. These are "parts" of the identity function, necessary conditions for identity but not sufficient by themselves. In order for me to consider A and B as the same Person they need to have the same birth date. And the statue need to be made of the same material. 
 
-Why identity principles and conditions are important for us? Because by thinking about them we guide the construction of our types hierarchy. They impose constraints on how we can combine the different OntoUML constructs to design our conceptual models.
+Why identity principles and conditions are important for us? Because by thinking about them we are guided in the construction of our types hierarchy. They impose constraints on how we can combine the different OntoUML constructs to design our conceptual models. Will talk about these constraints when we present the stereotypes usage.
 
 For now, just keep in mind that:
 
