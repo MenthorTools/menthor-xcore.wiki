@@ -3,3 +3,5 @@
 If you want to learn how to use the infrastructure, click [here] ().
 
 If you want to learn more about OntoUML, click [here](https://github.com/MenthorTools/ontouml/wiki/OntoUML-Tutorial) to go to our tutorial. 
+
+If you want to browse our Pattern Library, click [here]
