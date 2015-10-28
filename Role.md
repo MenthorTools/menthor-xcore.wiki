@@ -36,16 +36,18 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 **Q2:** Can a «Role» be used to specialize another «Role»?<br>
 **A2:** Yes, there is no restriction regarding it. Again, take care when doing so. Since the language only require at least one indirect dependency for a «Role», you might forget to define additional dependencies for the sub-types.
 
+
+
 ### Usage Examples
 
-**EX1:** Usually, subkinds come in groups, like in the examples below:
+**EX1:** Conceptual model about roles in the Catholic clergy([see more](http://www.menthor.net/clergy.html)):
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-application-2.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/583962_orig.png)
 
-**EX2:** Fragment from the Normative Acts Ontology ([see more](http://www.menthor.net/normative-acts.html)):
+**EX2:** Fragment from an ontological analysis of a Human Genome scheme ([see more](http://www.menthor.net/normative-acts.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/7458727_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/8075130_orig.png)
 
-**EX3:** Fragment of a conceptual model about Brazilian Universities ([see more](http://www.menthor.net/university.html)):
+**EX3:** Fragment of a conceptual model about Brazilian Universities ([see more](http://www.menthor.net/clergy.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/5083146_orig.png) 
