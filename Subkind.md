@@ -32,10 +32,10 @@ Let's see some examples:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-application-2.png)
 
-**EX2:** Fragment from the Normative Acts Ontology ([see more](http://www.menthor.net/o3.html)):
+**EX2:** Fragment from the Normative Acts Ontology ([see more](http://www.menthor.net/normative-acts.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/7458727_orig.png)
 
-**EX3:** Fragment of a conceptual model about Brazilian Universities:
+**EX3:** Fragment of a conceptual model about Brazilian Universities ([see more](http://www.menthor.net/university.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/5083146_orig.png) 
