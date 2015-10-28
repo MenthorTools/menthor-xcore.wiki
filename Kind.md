@@ -1,5 +1,15 @@
 # Kind
 
+### Overview
+**Provides Identity:** No<br>
+**Identity Principle:** Single<br>
+**Rigidity:** Anti-rigid<br>
+**Dependency:** Relationally Dependent<br>
+**Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
+**Allowed Subtypes:** «Role»<br>
+**Allowed Associations*:** All but «Structuration»<br>
+
+### Definition
 A **«Kind»** is construct you are going to use in most of your models. It is used to represent **rigid** concepts that provide an **identity principle** for their instances and do not require a **relational dependency**. 
 
 Let's see some examples:
