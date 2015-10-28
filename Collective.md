@@ -7,6 +7,6 @@
 **Dependency:** Optional<br>
 **Allowed Supertypes:** «Category», «Mixin»<br>
 **Allowed Subtypes:** «Subkind», «Role», «Phase»<br>
-**Forbidden Associations:** «ComponentOf», «SubQuantityOf» and «Structuration»<br>
+**Forbidden Associations:** «ComponentOf», «SubQuantityOf», «Derivation» and «Structuration»<br>
 
 ### Definition
