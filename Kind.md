@@ -6,13 +6,13 @@ Let's see some examples:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-examples.png)
 
-Rules for using kinds:
+### Usage constraints
 
-1) A «Kind» cannot have another identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. Because of this rule, the following usages are not allowed:
+**R1:** A «Kind» cannot have another identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. Because of this rule, the following usages are not allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-1.png)
 
-2) A «Kind» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type. Therefore, the following is not allowed:
+**R2:** A «Kind» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type. Therefore, the following is not allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-2.png)
 
