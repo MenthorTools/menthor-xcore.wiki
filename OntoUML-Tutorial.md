@@ -17,7 +17,7 @@ The outline of the tutorial is:
     4. Dependency
     5. Objects x Events
 2. Core Class Stereotypes
-    1. Kind
+    1. [Kind](https://github.com/MenthorTools/ontouml/wiki/Kind)
     2. Subkind
     3. Role
     4. Phase
