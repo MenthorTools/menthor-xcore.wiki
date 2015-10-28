@@ -10,6 +10,8 @@
 **Allowed Subtypes:** «Role»<br>
 **Allowed Associations*:** All but «Structuration»<br>
 
+\* Contextual usage of the role construct might restrict the usage of some relation types.
+
 ### Definition
 
 A **«Role»** is a construct used to represent **anti-rigid** specializations of identity providers («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») that are instantiated in relational contexts. All instances of a particular Role must follow the same identity principle.
@@ -60,4 +62,5 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 **EX3:** Fragment of the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/6461429_orig.png) 
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/6461429_orig.png)
+
