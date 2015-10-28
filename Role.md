@@ -24,7 +24,7 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-2.png)
 
-**R3:** A «Role» cannot be a supertype of a mixin types («Category», «RoleMixin», «Mixin»). 
+**R4:** A «Role» cannot be a supertype of a mixin types («Category», «RoleMixin», «Mixin»). 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-3.png)
 
