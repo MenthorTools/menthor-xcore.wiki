@@ -40,7 +40,7 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ### Usage Examples
 
-**EX1:** Conceptual model about roles in the Catholic clergy([see more](http://www.menthor.net/clergy.html)):
+**EX1:** Conceptual model about roles in the Catholic clergy ([see more](http://www.menthor.net/clergy.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/583962_orig.png)
 
@@ -48,6 +48,6 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/8075130_orig.png)
 
-**EX3:** Fragment of a conceptual model about Brazilian Universities ([see more](http://www.menthor.net/clergy.html)):
+**EX3:** Fragment of the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/5083146_orig.png) 
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/6461429_orig.png) 
