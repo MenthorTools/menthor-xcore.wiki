@@ -25,3 +25,6 @@ Let's start with a Person's name. Did you ever meet two folks with the very same
 Another problem with using name as identity is that often, people change their names. Our function needs to be not only able to distinguish two individuals in the same moment in time, but also through time. How else would we be able to meet someone today and recognize that same person tomorrow? So, our function needs to always return the same individual for a given input.
 
 Now, let's analyze the reason why the social security number (SSN), the codice fiscale and the CPF are not very good identity principles for people. The answer is quite simple, our function needs to apply to everybody. If you are not American or never worked in the USA, you probably don't have a SSN, right? Even young children born in the USA might not have. 
+
+
+
