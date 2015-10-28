@@ -6,7 +6,7 @@ Here are some examples of roles:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-examples.png)
 
-### Usage constraints
+### Constraints
 
 **R1:** A «Role» must **always** have exactly one identity provider («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). To model our list of roles presented above, we should given them identity providers:
 
