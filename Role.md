@@ -12,9 +12,9 @@ Here are some examples of roles:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-application-1.png)
 
-**R2:** Because it is a rigid type, a «Subkind» cannot have an anti-rigid type («Role», «Phase», «RoleMixin») as an ancestor. Therefore, the following fragments would not be allowed:
+**R2:** Every «Role» must be connected, directly or indirectly, to a «mediation» relation, since it is a relationally dependent construct. Continuing our example above, we should do the following:
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-application-2.png)
 
 **R3:** Since every instance of a «Subkind» follows the same identity principle, a «Subkind» cannot have an mixin type («Category», «Mixin», «RoleMixin») as a descendant, i.e., a direct or indirect subtype. Fragments like the ones below are not allowed:
 
