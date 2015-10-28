@@ -7,4 +7,4 @@
 **Dependency:** Mandatory («Characterization»)<br>
 **Allowed Supertypes:** «Category», «Mixin»<br>
 **Allowed Subtypes:** «SubKind», «Role», «Phase» <br>
-**Forbidden Associations:** «Structuration»<br>
+**Forbidden Associations:** «Structuration», «ComponentOf», «SubCollectionOf», «MemberOf», «SubQuantityOf», «Derivation»<br>
