@@ -16,32 +16,27 @@ The outline of the tutorial is:
     3. [Identity](https://github.com/MenthorTools/ontouml/wiki/Indentity) 
     4. [Dependency]()
     5. [Objects x Events]()
-2. Core Class Stereotypes
+2. Class Stereotypes
     1. [Kind](https://github.com/MenthorTools/ontouml/wiki/Kind)
     2. [Subkind](https://github.com/MenthorTools/ontouml/wiki/Subkind)
-    3. [Role]()
-    4. [Phase]()
-    5. [Category]()
-    6. [RoleMixin]()
-    7. [Mixin]()
-    8. [Relator]()
-3. Core Relation Stereotypes
-    1. [Formal]()
-    2. [Mediation]()
-    3. [Material and Derivation]()
-4. Part-Whole Relations
-    1. [Functional Complex]()
-    2. [Collective]()
-    3. [Quantity]()
-5. Intrinsic Properties
-    1. [Mode]()
-    2. [Quality]()
-6. Events
-7. Powertypes
-
-
-
-
-
-
-
+    3. [Role](https://github.com/MenthorTools/ontouml/wiki/Role)
+    4. [Phase](https://github.com/MenthorTools/ontouml/wiki/Phase)
+    5. [Category](https://github.com/MenthorTools/ontouml/wiki/Category)
+    6. [RoleMixin](https://github.com/MenthorTools/ontouml/wiki/RoleMixin)
+    7. [Mixin](https://github.com/MenthorTools/ontouml/wiki/Mixin)
+    8. [Relator](https://github.com/MenthorTools/ontouml/wiki/Relator)
+    9. [Mode](https://github.com/MenthorTools/ontouml/wiki/Mode)
+    10. [Quality](https://github.com/MenthorTools/ontouml/wiki/Quality)
+    11. [Collective](https://github.com/MenthorTools/ontouml/wiki/Collective)
+    12. [Quantity](https://github.com/MenthorTools/ontouml/wiki/Quantity)
+3. Relation Stereotypes
+    1. [Formal](https://github.com/MenthorTools/ontouml/wiki/Formal)
+    2. [Mediation](https://github.com/MenthorTools/ontouml/wiki/Mediation)
+    3. [Material](https://github.com/MenthorTools/ontouml/wiki/Material)
+    3. [Derivation](https://github.com/MenthorTools/ontouml/wiki/Derivation)
+    3. [Characterization](https://github.com/MenthorTools/ontouml/wiki/Characterization)
+    4. Part-Whole Relations
+        1. [ComponentOf](https://github.com/MenthorTools/ontouml/wiki/ComponentOf)
+        2. [SubCollectionOf](https://github.com/MenthorTools/ontouml/wiki/SubCollectionOf)
+        3. [MemberOf](https://github.com/MenthorTools/ontouml/wiki/MemberOf)
+        4. [SubQuantityOf](https://github.com/MenthorTools/ontouml/wiki/SubQuantityOf)
