@@ -20,9 +20,9 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-1.png)
 
-**R3:** Since every instance of a «Subkind» follows the same identity principle, a «Subkind» cannot have an mixin type («Category», «Mixin», «RoleMixin») as a descendant, i.e., a direct or indirect subtype. Fragments like the ones below are not allowed:
+**R3:** A «Role» cannot be a supertype of a rigid type («Kind», «Subkind», «Collective», «Quantity», «Relator», «Category»). 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-forbidden-3.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-2.png)
 
 
 ### Common questions: 
