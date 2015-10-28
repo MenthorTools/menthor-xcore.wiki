@@ -18,7 +18,7 @@ Here are some examples of roles:
 
 Remember that you can't defined a relational dependency with a minimum cardinality of zero. Therefore, the fragment below is wrong!
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-forbidden-1.png)
 
 **R3:** Since every instance of a «Subkind» follows the same identity principle, a «Subkind» cannot have an mixin type («Category», «Mixin», «RoleMixin») as a descendant, i.e., a direct or indirect subtype. Fragments like the ones below are not allowed:
 
