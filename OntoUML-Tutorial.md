@@ -18,24 +18,24 @@ The outline of the tutorial is:
     5. Objects x Events
 2. Core Class Stereotypes
     1. [Kind](https://github.com/MenthorTools/ontouml/wiki/Kind)
-    2. Subkind
-    3. Role
-    4. Phase
-    5. Category
-    6. RoleMixin
-    7. Mixin
-    8. Relator
+    2. [Subkind](https://github.com/MenthorTools/ontouml/wiki/Subkind)
+    3. [Role]()
+    4. [Phase]()
+    5. [Category]()
+    6. [RoleMixin]()
+    7. [Mixin]()
+    8. [Relator]()
 3. Core Relation Stereotypes
-    1. Formal
-    2. Mediation
-    3. Material and Derivation
+    1. [Formal]()
+    2. [Mediation]()
+    3. [Material and Derivation]()
 4. Part-Whole Relations
-    1. Functional Complex
-    2. Collective
-    3. Quantity
+    1. [Functional Complex]()
+    2. [Collective]()
+    3. [Quantity]()
 5. Intrinsic Properties
-    1. Mode
-    2. Quality
+    1. [Mode]()
+    2. [Quality]()
 6. Events
 7. Powertypes
 
