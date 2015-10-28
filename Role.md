@@ -30,8 +30,11 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ### Common questions: 
 
-**Q1:** Are subkinds only used to specialize kinds?<br>
-**A1:** No! Even though the name might be a little misleading, a «Subkind» may be used to specialize any identity provider, which includes «Collective», «Quantity» and «Relator». 
+**Q1:** Can I define multiples dependencies for a «Role»?<br>
+**A1:** Yes, there is no restriction in the number of dependencies one can define for a «Role». However, think carefully before doing so. You might be adding some unwanted instantiations to your ontology. This is an Ontological Anti-Pattern, called Multiple Dependency (read more about it [here](https://www.researchgate.net/publication/268220197_Ontology_Validation_for_Managers))
+
+**Q2:** Can a «Role» be used to specialize another «Role»?<br>
+**A2:** Yes, there is no restriction regarding it. Again, take care when doing so. Since the language only require at least one indirect dependency for a «Role», you might forget to define additional dependencies for the sub-types.
 
 ### Usage Examples
 
