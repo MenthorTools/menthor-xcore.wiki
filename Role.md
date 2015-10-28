@@ -52,8 +52,8 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 
 ### Overview
 
-**Provides Identity:** No
-**Identity Principle:** Single 
-**Rigidity:** Anti-rigid
-**Dependency:** Relationally Dependent
-**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»
+**Provides Identity:** No<br>
+**Identity Principle:** Single<br>
+**Rigidity:** Anti-rigid<br>
+**Dependency:** Relationally Dependent<br>
+**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
