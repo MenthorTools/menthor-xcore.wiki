@@ -23,22 +23,19 @@ Let's see some examples:
 
 ### Common questions: 
 
-**Q1:** If a «Kind» is relationally independent, does that mean we cannot define relations for theses types?<br>
-**A1:** No! When we say that a «Kind» is relationally independent, we mean that it does not necessarily require a relation to be defined, like a «Role» does. Here is an example in which a «Kind» has a dependency.
-
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/8851946_orig.png)
-
-This example was extracted from the Software Requirements Reference Ontology (SRRO). Click [here](http://www.menthor.net/srro.html) to take a look at it.
-
+**Q1:** Are subkinds only used to specialize kinds?<br>
+**A1:** No! Even though the name might be a little misleading, a «Subkind» may be used to specialize any identity provider, which includes «Collective», «Quantity» and «Relator». 
 
 ### Usage Examples
 
-Fragment from the Configuration Management Task Ontology ([see more](http://www.menthor.net/cmto.html)):
+**EX1:** Usually, subkinds come in groups, like in the examples below:
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/3330820_orig.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-application-2.png)
 
-Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
+**EX2:** Fragment from the Normative Acts Ontology ([see more](http://www.menthor.net/o3.html)):
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind_example_o3.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/7458727_orig.png)
 
-Fragment from 
+**EX3:** Fragment of a conceptual model about Brazilian Universities:
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/5083146_orig.png) 
