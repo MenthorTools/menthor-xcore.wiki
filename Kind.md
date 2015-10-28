@@ -27,5 +27,5 @@ This example was extracted from the Software Requirements Reference Ontology (SR
 
 
 
-Usage of the «Kind» stereotype in real models:
+### Usage Examples
 
