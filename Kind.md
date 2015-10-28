@@ -15,6 +15,7 @@ Rules for using kinds:
 2) A «Kind» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type. Therefore, the following is not allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-2.png)
+
 Common questions: 
 
 **Q1:** If a «Kind» is relationally independent, does that mean we cannot define relations for theses types?<br>
