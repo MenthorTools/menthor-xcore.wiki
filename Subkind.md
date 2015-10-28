@@ -6,8 +6,8 @@
 **Identity Principle:** Single<br>
 **Rigidity:** Rigid<br>
 **Dependency:** Optional<br>
-**Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Category», «Mixin»<br>
-**Allowed Subtypes:** «Role», «Phase»<br>
+**Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Quality», «Mode», «Category», «Mixin»<br>
+**Allowed Subtypes:** «SubKind», «Role», «Phase»<br>
 **Forbidden Associations:** «Structuration»<br>
 
 ### Definition
