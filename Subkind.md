@@ -6,17 +6,17 @@ Let's see some examples:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-examples.png)
 
-Rules for using kinds:
+### Usage constraints
 
-1) A «Subkind» must **always** have exactly one identity provider («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Therefore, our examples in the first figure should be modelled as:
+**R1:** A «Subkind» must **always** have exactly one identity provider («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Therefore, our examples in the first figure should be modelled as:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-application-1.png)
 
-2) Because it is a rigid type, a «Subkind» cannot have an anti-rigid type («Role», «Phase», «RoleMixin») as an ancestor. Therefore, the following fragments would not be allowed:
+**R2:** Because it is a rigid type, a «Subkind» cannot have an anti-rigid type («Role», «Phase», «RoleMixin») as an ancestor. Therefore, the following fragments would not be allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-forbidden-2.png)
 
-3) Since every instance of a «Subkind» follows the same identity principle, a «Subkind» cannot have an mixin type («Category», «Mixin», «RoleMixin») as a descendant, i.e., a direct or indirect subtype. Fragments like the ones below are not allowed:
+**R3:** Since every instance of a «Subkind» follows the same identity principle, a «Subkind» cannot have an mixin type («Category», «Mixin», «RoleMixin») as a descendant, i.e., a direct or indirect subtype. Fragments like the ones below are not allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-forbidden-3.png)
 
@@ -29,7 +29,6 @@ Rules for using kinds:
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/8851946_orig.png)
 
 This example was extracted from the Software Requirements Reference Ontology (SRRO). Click [here](http://www.menthor.net/srro.html) to take a look at it.
-
 
 
 ### Usage Examples
