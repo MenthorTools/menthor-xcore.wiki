@@ -8,9 +8,9 @@ Here are some examples of roles:
 
 ### Usage constraints
 
-**R1:** A «Subkind» must **always** have exactly one identity provider («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Therefore, our examples in the first figure should be modelled as:
+**R1:** A «Role» must **always** have exactly one identity provider («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). To model our list of roles presented above, we should given them identity providers:
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/subkind-application-1.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/role-application-1.png)
 
 **R2:** Because it is a rigid type, a «Subkind» cannot have an anti-rigid type («Role», «Phase», «RoleMixin») as an ancestor. Therefore, the following fragments would not be allowed:
 
