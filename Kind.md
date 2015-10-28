@@ -29,3 +29,12 @@ This example was extracted from the Software Requirements Reference Ontology (SR
 
 ### Usage Examples
 
+Fragment from the Configuration Management Task Ontology ([see more](http://www.menthor.net/cmto.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/3330820_orig.png)
+
+Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind_example_o3.png)
+
+Fragment from 
