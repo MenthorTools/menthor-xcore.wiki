@@ -26,5 +26,22 @@ Another problem with using name as identity is that often, people change their n
 
 Now, let's analyze the reason why the social security number (SSN), the codice fiscale and the CPF are not very good identity principles for people. The answer is quite simple, our function needs to apply to everybody. If you are not American or never worked in the USA, you probably don't have a SSN, right? Even young children born in the USA might not have. 
 
+The last important fact about identity principle is that every individual must have *exactly one*. 
 
+So, what is the identity principle for a person? One's fingerprint, iris pattern, DNA? Well, it is really hard to define it, even though we know it is there. What we can "touch" are what's called the **identity conditions**. These are "parts" of the identity function, necessary conditions for identity but not sufficient by themselves. In order for me to consider A and B as the same Person they need to have the same birth date. And the statue need to be made of the same material. 
 
+Why identity principles and conditions are important for us? Because by thinking about them we guide the construction of our types hierarchy. They impose constraints on how we can combine the different OntoUML constructs to design our conceptual models.
+
+For now, just keep in mind that:
+
+Some types have the characteristic of providing identity principles for their instances. They are stereotype as: «Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity». Here are some examples:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/identity-provider.png)
+
+Some other types don't provide identity principle for their instances, but they all share a common one. They are stereotyped as: «Subkind», «Role» and «Phase». Here are some examples:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/inherited-identity.png)
+
+Some other types don't provide identity and their instances follow different identity principles. They are stereotyped as: «RoleMixin», «Mixin» and «Category». Here are some examples:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mixed-identity.png)
