@@ -1,6 +1,6 @@
 # Kind
 
-A **«Kind»** is construct you are going to use in most of your models. It is used to represent **rigid** concepts, which **provide identity** principle for their instances and are **relationally independent**. 
+A **«Kind»** is construct you are going to use in most of your models. It is used to represent **rigid** concepts that provide an **identity principle** for their instances and do not require a **relational dependency**. 
 
 Let's see some examples:
 
@@ -13,6 +13,13 @@ Rules for using kinds:
 Because of that rule, the following usages are not allowed:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-1.png)
+
+Common questions: 
+
+**Q1:** If a «Kind» is relationally independent, does that mean we cannot define relations for theses types?
+**A1:** No! When we say that a «Kind» is relationally independent, we mean that it does not necessarily require a relation to be defined, like a «Role» does. Here is an example in which a «Kind» has a dependency.
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/8851946_orig.png)
 
 Usage of the «Kind» stereotype in real models:
 
