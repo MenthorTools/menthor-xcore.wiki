@@ -14,6 +14,6 @@ Now, what if the statue was broken into very little pieces, like in the picture 
 
 ![](http://www.greenwiselandscapeproducts.com/images/marble-chips-orlando.jpg)
 
-Would you say that these marble debris are still the statue? Somehow our intuition says no, right? These debris cannot be Venus anymore.
+Would you say that these marble debris are still the statue? Somehow our intuition says no, right? These debris cannot be Venus anymore. But why do we say "Yes" to the first question and "No" to the second one? Because of our common sense identity principle for statue. 
 
-But why do we say "Yes" for the first question and "No" to the second one.
+An **identity principle** is a sort of function we use to distinguish two individuals. Let's use the simplest example of all: the identity principle of sets. Two sets, A and B, are the same if, and only if, they have the same elements. Therefore, if A = {1,2} and B = {2,3} then A != B. 
