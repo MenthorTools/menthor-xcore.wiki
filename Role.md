@@ -7,6 +7,7 @@
 **Rigidity:** Anti-rigid<br>
 **Dependency:** Relationally Dependent<br>
 **Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
+**Allowed Subtypes:** «Role»
 
 ### Definition
 
