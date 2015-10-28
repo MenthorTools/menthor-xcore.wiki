@@ -7,7 +7,7 @@
 **Dependency:** Optional<br>
 **Allowed Supertypes:** «Category», «Mixin»<br>
 **Allowed Subtypes:** «Subkind», «Role», «Phase»<br>
-**Forbidden Associations*:** «SubCollectionOf», «SubQuantityOf» and «Structuration»<br>
+**Forbidden Associations:** «SubCollectionOf», «SubQuantityOf» and «Structuration»<br>
 
 ### Definition
 A **«Kind»** is construct you are going to use in most of your models. It is used to represent **rigid** concepts that provide an **identity principle** for their instances and do not require a **relational dependency**. 
