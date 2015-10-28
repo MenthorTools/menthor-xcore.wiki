@@ -12,8 +12,8 @@ The outline of the tutorial is:
 
 1. Theoretical Foundations
     1. [Classes and Individuals](https://github.com/MenthorTools/ontouml/wiki/Classes-and-Individuals)
-    2. [Rigidity] (https://github.com/MenthorTools/ontouml/wiki/Rigidity)
-    3. Identity
+    2. [Rigidity](https://github.com/MenthorTools/ontouml/wiki/Rigidity)
+    3. [Identity](https://github.com/MenthorTools/ontouml/wiki/Indentity) 
     4. Dependency
     5. Objects x Events
 2. Core Class Stereotypes
