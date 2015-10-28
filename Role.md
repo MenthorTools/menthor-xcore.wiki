@@ -10,7 +10,7 @@
 **Allowed Subtypes:** «Role»<br>
 **Allowed Associations*:** All but «Structuration»<br>
 
-\* Contextual usage of the role construct might restrict the usage of some relation types.
+\* Particular relation constraints might apply.
 
 ### Definition
 
