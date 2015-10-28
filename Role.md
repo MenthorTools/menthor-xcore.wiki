@@ -6,8 +6,9 @@
 **Identity Principle:** Single<br>
 **Rigidity:** Anti-rigid<br>
 **Dependency:** Relationally Dependent<br>
-**Allowed Super-types:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
+**Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Phase», «Role», «RoleMixin»<br>
 **Allowed Subtypes:** «Role»
+**Allowed Associations:** All but «Structuration»
 
 ### Definition
 
