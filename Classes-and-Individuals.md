@@ -34,4 +34,6 @@ We represent generalizations are lines with arrow heads on the end connected to 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/generalization.png)
 
-When we build a model in OntoUML we are formally defining types by specifying the characteristics they impose on their instances.
+When we build a model in OntoUML we are formally defining types by specifying the characteristics they impose on their instances. 
+
+IMPORTANT: OntoUML *ONLY* supports the specification of *TYPES*. Therefore, you *can't* specify an *individual* in an OntoUML model. Making an analogy to regular UML, you can create Class Diagrams, but there is no Object diagram.
