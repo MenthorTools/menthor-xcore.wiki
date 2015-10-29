@@ -40,3 +40,19 @@ Here are some examples of phases:
 **R4:** A «Phase» cannot be a super-type of a mixin type («Category», «RoleMixin», «Mixin»).
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-4.png)
+
+### Common questions: 
+
+**Q1:** Do I have to represent the intrinsic property which is affecting the instantiation of the phase?<br>
+**A1:** No, OntoUML does not require you to do that. However, whenever it is possible, you should represent everything needed to define the phase. On one hand, if you want to represent the Living and Deceased phases of a Person, it is ok. On the other hand, if representing Adult and Child, your model would be a lot more precise if you include the age property on your model and the OCL constraint defining the instantiation of the two phases.
+
+**Q2:** Can I define phases using modes? <br>
+**A2:** Yes. The fragment below is an example of how to do that.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-application-3.png)
+
+### Examples
+
+**EX1:** Conceptual model about roles in the Catholic clergy ([see more](http://www.menthor.net/clergy.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/583962_orig.png)
