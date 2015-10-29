@@ -36,3 +36,12 @@ You can find some examples of modes below:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-forbidden-1.png)
 
+### Examples
+
+**EX1:** Fragment from the Configuration Management Task Ontology ([see more](http://www.menthor.net/cmto.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/6216663_orig.png)
+
+**EX2:** Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4611138_orig.png)
