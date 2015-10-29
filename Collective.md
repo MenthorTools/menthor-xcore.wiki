@@ -8,6 +8,7 @@
 **Allowed Supertypes:** «Category», «Mixin»<br>
 **Allowed Subtypes:** «Subkind», «Role», «Phase»<br>
 **Forbidden Associations:** «ComponentOf», «SubQuantityOf», «Derivation» and «Structuration»<br>
+**Abstract:** No restriction (default: false)<br>
 
 ### Definition
 
