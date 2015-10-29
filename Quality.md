@@ -23,6 +23,10 @@ Find in the next figure some examples of qualities:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-examples.png)
 
+You can define different types of geometrical structures for a quality value using dimensions and domains. Here is an example:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-application-2.png)
+
 ### Constraints
 
 **C1:** A Quality must always be connected, through a characterization to another type. 
