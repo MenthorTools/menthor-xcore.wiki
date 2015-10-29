@@ -9,7 +9,7 @@
 **Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Quality», «Mode», «Category», «Mixin»<br>
 **Allowed Subtypes:** «SubKind», «Role», «Phase»<br>
 **Forbidden Associations:** «Structuration»<br>
-**Abstract: Undefined (No by default)<br>
+**Abstract:** Undefined (No by default)<br>
 
 ### Definition
 A **«Subkind»** is a construct used to represent **rigid** specializations of identity providers («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity»). By default, its usage do not require a **relational dependency**.
