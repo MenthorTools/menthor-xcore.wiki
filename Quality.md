@@ -12,6 +12,11 @@
 
 ### Definition
 
-A **«Quality»** is a particular type of intrinsic property which has a value structured in at least on structure. Qualities are things that are existentially dependent on the things they characterize, called their bearers. Types stereotyped as «Quality» are also **rigid**. 
+A **«Quality»** is a particular type of intrinsic property which has an structured value. Qualities are things that are existentially dependent on the things they characterize, called their bearers. Types stereotyped as «Quality» are also **rigid**. 
 
-Some examples of qualities are:
+OntoUML differentiates between three types of qualities:
+
+Find in the next figure some examples of qualities:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-examples.png)
+
