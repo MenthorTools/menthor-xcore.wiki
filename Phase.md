@@ -16,3 +16,7 @@ The **«Phase»** stereotype is used to represent **anti-rigid** subtypes of ide
 *Tip: When defining a phase partition, think about which property (or properties) variation is causing the instantiation of the phases and include it in your model. For instance, when defining the phases Child, Adult and Elder for Person, you should include an age property for the type Person.*
 
 Here are some examples of phases:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-examples.png)
+
+### Constraints
