@@ -8,3 +8,4 @@
 **Allowed Supertypes:** «RoleMixin», «Mixin»<br>
 **Allowed Subtypes:** «Role»<br>
 **Forbidden Associations:** «Structuration»<br>
+**Abstract:** True<br>
