@@ -20,3 +20,7 @@ Here are some examples of phases:
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-examples.png)
 
 ### Constraints
+
+**R1:** A «Phase» must always have **exactly one identity provider** («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Our phases should all be modelled as:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-application-1.png)
