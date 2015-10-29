@@ -21,6 +21,10 @@ Here are some examples of phases:
 
 ### Constraints
 
-**R1:** A «Phase» must always have **exactly one identity provider** («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Our phases should all be modelled as:
+**R1:** A «Phase» must always have **exactly one identity provider** («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity») as an ancestor (a direct or indirect super-type). Our examples above should be modelled as:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-application-1.png)
+
+**R2:** A «Phase» must always be part of a partition (a generalization set disjoint and complete). Modeling a Phase as in example below is forbidden:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-2.png)
