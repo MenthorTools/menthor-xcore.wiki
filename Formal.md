@@ -29,4 +29,9 @@ Here are some examples in OntoUML:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/formal-examples.png)
 
+To specify how the relation can be reduced, use an OCL derivation rule:
+
+    context Person::lighter : Set(Person)
+    derive : Person.allInstances()->select(x | self.weight > x.weight)
+
 *Tip: Due to its ontological, the Formal relations have no constraints in OntoUML. Nonetheless, make sure the relation you are modeling is indeed a comparative one. Think about how to reduce the relation to a comparison between values and represent the necessary properties.*
