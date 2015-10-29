@@ -48,7 +48,7 @@ Remember that you can't defined a relational dependency with a minimum cardinali
 **Q2:** Can a «Role» be used to specialize another «Role»?<br>
 **A2:** Yes, there is no restriction regarding it. Again, take care when doing so. Since the language only require at least one indirect dependency for a «Role», you might forget to define additional dependencies for the sub-types.
 
-### Usage Examples
+### Examples
 
 **EX1:** Conceptual model about roles in the Catholic clergy ([see more](http://www.menthor.net/clergy.html)):
 
