@@ -53,6 +53,6 @@ Here are some examples of phases:
 
 ### Examples
 
-**EX1:** Conceptual model about roles in the Catholic clergy ([see more](http://www.menthor.net/clergy.html)):
+**EX1:** Conceptual model about Brazilian Universities ([see more](http://www.menthor.net/university.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/583962_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/9904412_orig.png)
