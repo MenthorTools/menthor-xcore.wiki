@@ -36,3 +36,7 @@ Here are some examples of phases:
 **R4:** A «Phase» cannot be a super-type of a rigid type («Kind», «Collective», «Quantity», «Relator», «Mode», «Quantity», «Subkind», «Category»).
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-1.png)
+
+**R4:** A «Phase» cannot be a super-type of a mixin type («Category», «RoleMixin», «Mixin»).
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-4.png)
