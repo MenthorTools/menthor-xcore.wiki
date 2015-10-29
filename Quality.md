@@ -41,7 +41,7 @@ You can define different types of geometrical structures for a quality value usi
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-forbidden-2.png)
 
-**C4:** Qualtities cannot have as descendants the following types: «Kind», «Quantiy», «Collective», «RoleMixin», «Relator», «Mode». 
+**C4:** Qualtities cannot have as descendants the following types: «Kind», «Quantiy», «Collective», «RoleMixin», «Category», «Mixin», «Relator», «Mode». 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-forbidden-3.png)
 
