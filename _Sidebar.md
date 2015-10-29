@@ -25,9 +25,8 @@
         3. [Material](https://github.com/MenthorTools/ontouml/wiki/Material)
         4. [Derivation](https://github.com/MenthorTools/ontouml/wiki/Derivation)
         5. [Characterization](https://github.com/MenthorTools/ontouml/wiki/Characterization)
-        6. Part-Whole Relations
-        7. [ComponentOf](https://github.com/MenthorTools/ontouml/wiki/ComponentOf)
-        8. [SubCollectionOf](https://github.com/MenthorTools/ontouml/wiki/SubCollectionOf)
-        9. [MemberOf](https://github.com/MenthorTools/ontouml/wiki/MemberOf)
-        10. [SubQuantityOf](https://github.com/MenthorTools/ontouml/wiki/SubQuantityOf)
+        6. [ComponentOf](https://github.com/MenthorTools/ontouml/wiki/ComponentOf)
+        7. [SubCollectionOf](https://github.com/MenthorTools/ontouml/wiki/SubCollectionOf)
+        8. [MemberOf](https://github.com/MenthorTools/ontouml/wiki/MemberOf)
+        9. [SubQuantityOf](https://github.com/MenthorTools/ontouml/wiki/SubQuantityOf)
 3. [OntoUML Pattern Catalogue](https://github.com/MenthorTools/ontouml/wiki/Pattern-Catalogue)
