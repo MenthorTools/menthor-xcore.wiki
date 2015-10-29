@@ -16,3 +16,23 @@ A **«Mode»** is a particular type of intrinsic property that has no structured
 
 You can find some examples of modes below:
 
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-examples.png)
+
+### Constraints
+
+**C1:** Every «Mode» must be (directly or indirectly) connected to an association end of at least one «characterization» relation. 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-application-1.png)
+
+**C2:** The multiplicity of the characterized end (opposite to the Mode) must be exactly one. Therefore, the following examples are forbidden.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-forbidden-3.png)
+
+**C3:** Modes cannot have as ancestors the following types: «Kind», «Quantiy», «Collective», «Subkind», «Role», «RoleMixin», «Phase», «Relator», «Mode», «Quality». 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-forbidden-2.png)
+
+**C4:** Modes cannot have as descendants the following types: «Kind», «Quantiy», «Collective», «RoleMixin», «Category», «Mixin», «Relator», «Mode», «Quality». 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-forbidden-1.png)
+
