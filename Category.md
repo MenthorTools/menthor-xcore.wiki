@@ -8,4 +8,4 @@
 **Allowed Supertypes:** «Category», «Mixin»<br>
 **Allowed Subtypes:** «Subkind», «Kind», «Collective», «Quantity», «Relator»<br>
 **Forbidden Associations:** «Structuration»<br>
-**Abstract:** true<br>
+**Abstract:** True<br>
