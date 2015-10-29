@@ -9,3 +9,47 @@
 **Allowed Subtypes:** «Role»<br>
 **Forbidden Associations:** «Structuration»<br>
 **Abstract:** True<br>
+
+
+### Definition
+A **«RoleMixin»** is the equivalent of Role for types which aggregate instances with different identity principles. As its equivalent, it is also a anti-rigid type whose instantiation depends on a relational property. 
+
+Here are some examples:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-examples.png)
+
+RoleMixins usually occur in one of the two patterns:
+
+**Pattern 1:** RoleMixin defined by roles
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-pattern1.png)
+
+**Pattern 2:** RoleMixin as a role of a Category
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-pattern2.png)
+
+The second pattern is a more concise form of the first. They are semantically equivalent.
+
+### Constraints
+
+**C1:** A «RoleMixin» is always abstract. Notice that abstract classes are represented with an *italic* label.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-application-1.png)
+
+**C2:** A «Category» aggregate individuals that follow different identity principles, therefore it may not have as ancestor the following constructs: «Kind», «Quantity», «Collective», «Subkind», «Role», «Phase», «Relator», «Mode», «Quality». 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-forbidden-1.png)
+
+**C3:** A «Category» is a anti-rigid construct, therefore it cannot have as descendent any rigid or semi-rigid type, as: «Kind», «Quantity», «Collective», «Subkind», «Category», «Mixin», «Relator», «Mode», «Quality».
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-forbidden-2.png)
+
+### Examples
+
+**EX1:** Fragment from the ECG Ontology ([see more](http://www.menthor.net/ecg.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/792282_orig.png)
+
+**EX2:** Fragment from UFO-S, a commitment-based service ontology ([see more](http://www.menthor.net/ufo-s.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4586621_orig.png)
