@@ -1,0 +1,32 @@
+# Formal
+
+### Overview
+**Directed:** No<br>
+<br>
+**Source End**
+* **Allowed Types:** All
+* **Min. Cardinality:** 0
+* **Max. Cardinality:** *
+* **readOnly:** No restriction (default: False)
+
+**Target End**
+* **Allowed Types:** All
+* **Min. Cardinality:** 0
+* **Max. Cardinality:** *
+* **readOnly:** No restriction (default: False)
+
+**Binary Properties**
+* **Reflexivity:** Undefined
+* **Symmetry:** Undefined
+* **Transitivity:** Undefined
+* **Cyclicity:** Undefined
+
+### Definition
+
+The name Formal is short for Domain Comparative Formal Relation. This construct is used to represent relations that can be reduced to the comparison of the quality values that characterize the related individuals, like heavier-then, younger-then or cheaper-then.
+
+Here are some examples in OntoUML:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/formal-examples.png)
+
+*Tip: Due to its ontological, the Formal relations have no constraints in OntoUML. Nonetheless, make sure the relation you are modeling is indeed a comparative one. Think about how to reduce the relation to a comparison between values and represent the necessary properties.*
