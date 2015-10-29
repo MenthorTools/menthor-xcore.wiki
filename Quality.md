@@ -28,3 +28,8 @@ Find in the next figure some examples of qualities:
 **C1:** A Quality must always be connected, through a characterization to another type. 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-application-1.png)
+
+**C2:** The multiplicity of the characterized end (opposite to the quality) must be exactly one. Therefore, the following examples are forbidden.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-forbidden-1.png)
+
