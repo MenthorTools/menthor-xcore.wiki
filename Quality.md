@@ -23,3 +23,8 @@ Find in the next figure some examples of qualities:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-examples.png)
 
+### Constraints
+
+**C1:** A Quality must always be connected, through a characterization to another type. 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quality-application-1.png)
