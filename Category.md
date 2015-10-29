@@ -31,11 +31,11 @@ Categories are usually used in a refactoring process. For example, let's suppose
 
 **C3:** A «Category» is a rigid construct, therefore it cannot have as ancestor an anti-rigid type, as: «Role», «RoleMixin», «Phase». 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-forbidden-3.png)
 
 **C4:** Categories cannot have as descendants the following types: «Mixin», «Role», «Phase». 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mode-forbidden-1.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-forbidden-2.png)
 
 ### Examples
 
