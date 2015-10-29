@@ -9,6 +9,7 @@
 **Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Quality», «Mode», «Phase», «Role», «RoleMixin»<br>
 **Allowed Subtypes:** «Role»<br>
 **Forbidden Associations:** «Structuration»<br>
+**Abstract:** No restriction (default: false)<br>
 
 ### Definition
 A **«Role»** is a construct used to represent **anti-rigid** specializations of identity providers («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») that are instantiated in relational contexts. All instances of a particular Role must follow the same identity principle.
