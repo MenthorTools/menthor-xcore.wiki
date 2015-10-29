@@ -27,7 +27,7 @@ Categories are usually used in a refactoring process. For example, let's suppose
 
 **C2:** A «Category» aggregate individuals that follow different identity principles, therefore it may not have as ancestor the following constructs: «Kind», «Quantity», «Collective», «Subkind», «Role», «Phase», «Relator», «Mode», «Quality». 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-forbidden-1.png)
 
 **C3:** A «Category» is a rigid construct, therefore it cannot have as ancestor an anti-rigid type, as: «Role», «RoleMixin», «Phase». 
 
