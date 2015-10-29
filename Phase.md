@@ -28,3 +28,7 @@ Here are some examples of phases:
 **R2:** A «Phase» must always be part of a partition (a generalization set disjoint and complete). Modeling a Phase as in example below is forbidden:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-2.png)
+
+**R3:** A «Phase» cannot be a direct subtype of a RoleMixin or Category.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/phase-forbidden-3.png)
