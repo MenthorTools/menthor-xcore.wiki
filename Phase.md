@@ -8,6 +8,7 @@
 **Allowed Supertypes:** «Kind», «SubKind», «Quantity», «Collective», «Relator», «Quality», «Mode», «Phase»<br>
 **Allowed Subtypes:** «Phase», «Role»<br>
 **Forbidden Associations:** «Structuration»<br>
+**Abstract:** No restriction (default: false)<br>
 
 ### Definition
 The **«Phase»** stereotype is used to represent **anti-rigid** subtypes of identity providers («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») that are instantiated by changes in intrinsic properties (e.g. the age of a person, the color of an object, the condition of a car). All instances of a particular «Phase» must follow the same identity principle.
