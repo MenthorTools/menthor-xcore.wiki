@@ -39,10 +39,10 @@ Categories are usually used in a refactoring process. For example, let's suppose
 
 ### Examples
 
-**EX1:** Fragment from the Configuration Management Task Ontology ([see more](http://www.menthor.net/cmto.html)):
+**EX1:** Fragment from the ECG Ontology ([see more](http://www.menthor.net/ecg.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/3330820_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/792282_orig.png)
 
-**EX2:** Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
+**EX2:** Fragment from UFO-S, a commitment-based service ontology ([see more](http://www.menthor.net/ufo-s.html)):
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind_example_o3.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4586621_orig.png)
