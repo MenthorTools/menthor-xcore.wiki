@@ -35,3 +35,9 @@ To specify how the relation can be reduced, use an OCL derivation rule:
     derive : Person.allInstances()->select(x | self.weight > x.weight)
 
 *Tip: Due to its ontological, the Formal relations have no constraints in OntoUML. Nonetheless, make sure the relation you are modeling is indeed a comparative one. Think about how to reduce the relation to a comparison between values and represent the necessary properties.*
+
+### Usage Examples
+
+**EX1:** Fragment from OntoEmerge, an ontology about Emergency Plans ([see more](http://www.menthor.net/ontoemerge.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4197292_orig.png)
