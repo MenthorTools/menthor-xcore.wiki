@@ -17,7 +17,7 @@ Let's see some examples:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-examples.png)
 
-### Usage constraints
+### Constraints
 
 **R1:** A «Kind» cannot have another identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. Because of this rule, the following usages are not allowed:
 
@@ -36,7 +36,7 @@ Let's see some examples:
 
 This example was extracted from the Software Requirements Reference Ontology (SRRO). Click [here](http://www.menthor.net/srro.html) to take a look at it.
 
-### Usage Examples
+### Examples
 
 **EX1:** Fragment from the Configuration Management Task Ontology ([see more](http://www.menthor.net/cmto.html)):
 
