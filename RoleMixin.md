@@ -22,11 +22,11 @@ RoleMixins usually occur in one of the two patterns:
 
 **Pattern 1:** RoleMixin defined by roles
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-pattern1.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-application-1.png)
 
 **Pattern 2:** RoleMixin as a role of a Category
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-pattern2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-application-2.png)
 
 The second pattern is a more concise form of the first. They are semantically equivalent.
 
@@ -36,11 +36,11 @@ The second pattern is a more concise form of the first. They are semantically eq
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-application-1.png)
 
-**C2:** A «Category» aggregate individuals that follow different identity principles, therefore it may not have as ancestor the following constructs: «Kind», «Quantity», «Collective», «Subkind», «Role», «Phase», «Relator», «Mode», «Quality». 
+**C2:** A «RoleMixin» aggregate individuals that follow different identity principles, therefore it may not have as ancestor the following constructs: «Kind», «Quantity», «Collective», «Subkind», «Role», «Phase», «Relator», «Mode», «Quality». 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-forbidden-1.png)
 
-**C3:** A «Category» is a anti-rigid construct, therefore it cannot have as descendent any rigid or semi-rigid type, as: «Kind», «Quantity», «Collective», «Subkind», «Category», «Mixin», «Relator», «Mode», «Quality».
+**C3:** A «RoleMixin» is a anti-rigid construct, therefore it cannot have as descendent any rigid or semi-rigid type, as: «Kind», «Quantity», «Collective», «Subkind», «Category», «Mixin», «Relator», «Mode», «Quality».
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/rolemixin-forbidden-2.png)
 
