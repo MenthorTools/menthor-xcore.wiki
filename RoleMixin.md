@@ -46,10 +46,10 @@ The second pattern is a more concise form of the first. They are semantically eq
 
 ### Examples
 
-**EX1:** Fragment from the ECG Ontology ([see more](http://www.menthor.net/ecg.html)):
+**EX1:** Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/792282_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/8432288_orig.png)
 
-**EX2:** Fragment from UFO-S, a commitment-based service ontology ([see more](http://www.menthor.net/ufo-s.html)):
+**EX2:** Fragment from a conceptual model about Brazilian Public Tenders ([see more](http://www.menthor.net/public-tenders.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/4586621_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4440405_orig.png)
