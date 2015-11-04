@@ -12,7 +12,7 @@
 
 
 ### Definition
-A **«RoleMixin»** is the equivalent of «Role» for types that aggregate instances with different identity principles. A class stereotyped as «RoleMixin» is also an anti-rigid type whose instantiation depends on a relational property. 
+A **«RoleMixin»** is the equivalent of «Role» for types that aggregate instances with **different identity principles**. A class stereotyped as «RoleMixin» is also an **anti-rigid** type whose instantiation depends on a **relational** property. 
 
 Here are some examples:
 
