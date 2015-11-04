@@ -23,7 +23,7 @@ As categories, mixins are commonly applied during a refactoring process, in part
 
 ### Constraints
 
-**C1:** A «Mixin» is always abstract. Notice that abstract classes are represented with an *italic* label.
+**C1:** A «Mixin» is always abstract. Note that abstract classes are represented with *italic* labels.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mixin-application-2.png)
 
