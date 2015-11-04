@@ -25,7 +25,7 @@ As categories, mixins are commonly applied during a refactoring process, in part
 
 **C1:** A «Mixin» is always abstract. Notice that abstract classes are represented with an *italic* label.
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/category-application-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mixin-application-2.png)
 
 **C2:** A «Mixin» is a semi-rigid construct, therefore it cannot have as ancestor either a rigid or an anti-rigid type. Therefore, only mixins can be ancestor of other mixins.
 
