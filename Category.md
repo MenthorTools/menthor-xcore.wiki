@@ -11,7 +11,7 @@
 **Abstract:** True<br>
 
 ### Definition
-A **«Category»** is a rigid mixin that does not require a dependency to be specified. It is used to aggregate essential properties to individuals which following different identity principles. 
+A **«Category»** is a **rigid** mixin that does not require a dependency to be specified. It is used to aggregate essential properties to individuals which following **different identity principles**. 
 
 Let's see some examples:
 
