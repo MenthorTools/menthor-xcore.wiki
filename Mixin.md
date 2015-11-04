@@ -33,7 +33,7 @@ As categories, mixins are commonly applied during a refactoring process, in part
 
 ### Examples
 
-**EX1:** Conceptual model based on the Music Ontology ([see more](http://www.menthor.net/music-ontology.html):
+**EX1:** Conceptual model based on the Music Ontology ([see more](http://www.menthor.net/music-ontology.html)):
 
 ![](http://www.menthor.net/uploads/4/6/7/4/46744983/158347_orig.png)
 
