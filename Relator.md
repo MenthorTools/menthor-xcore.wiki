@@ -33,19 +33,19 @@ Note that the Relator meta-class is analogous to the Kind, Collective and Quanti
 
 **C3:** A «Relator» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-3.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-2.png)
 
 **C4:** A «Relator» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type.
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-4.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-3.png)
 
 **C5:** A «Relator» cannot have types that aggregate individuals with different identity principles  («Category», «RoleMixin» and «Mixin») as its direct or indirect subtypes. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-5.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-4.png)
 
 **C6:** As a rigid type, a «Relator» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-6.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-5.png)
 
 ### Examples
 
