@@ -29,7 +29,7 @@ Note that the Relator meta-class is analogous to the Kind, Collective and Quanti
 
 **C2:** The sum of the minimum cardinalities of the opposite ends of the mediations connected (directly or indirectly) to the relator must be greater or equal to 2.
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-application-2.png)
 
 **C3:** A «Relator» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
