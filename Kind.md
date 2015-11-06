@@ -19,13 +19,21 @@ Let's see some examples:
 
 ### Constraints
 
-**R1:** A «Kind» cannot have another identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. Because of this rule, the following usages are not allowed:
+**C1:** A «Kind» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-1.png)
 
-**R2:** A «Kind» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type. Therefore, the following is not allowed:
+**C2:** A «Kind» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-2.png)
+
+**C3:** A «Kind» cannot have types that aggregate individuals with different identity principles  («Category», «RoleMixin» and «Mixin») as its direct or indirect subtypes. 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-3.png)
+
+**C4:** As a rigid type, a «Kind» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind-forbidden-4.png)
 
 ### Common questions: 
 
