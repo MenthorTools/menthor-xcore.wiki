@@ -27,7 +27,7 @@ As categories, mixins are commonly applied during a refactoring process, in part
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mixin-application-2.png)
 
-**C2:** A «Mixin» is a semi-rigid construct, therefore it cannot have as ancestor either a rigid or an anti-rigid type. Therefore, only mixins can be ancestor of other mixins.
+**C2:** A «Mixin» is a semi-rigid construct and because of that, it cannot have as ancestor either a rigid or an anti-rigid type. Therefore, only mixins can be ancestor of other mixins.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/mixin-forbidden-1.png)
 
