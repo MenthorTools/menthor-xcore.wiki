@@ -41,20 +41,26 @@ Note that the Relator meta-class is analogous to the Kind, Collective and Quanti
 
 **C5:** A «Relator» cannot have types that aggregate individuals with different identity principles  («Category», «RoleMixin» and «Mixin») as its direct or indirect subtypes. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-4.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-5.png)
 
 **C6:** As a rigid type, a «Relator» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-5.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-4.png)
 
 ### Examples
 
-**EX1:** Conceptual model based on the Music Ontology ([see more](http://www.menthor.net/music-ontology.html)):
+**EX1:** Conceptual model about the Catholic Clergy ([see more](http://www.menthor.net/clergy.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/158347_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/583962_orig.png)
 
-**EX2:** Fragments extracted from the OntoUML Org Ontology (O3), a model about the active structure of organisations ([see more](http://www.menthor.net/o3.html)):
+**EX2:** Fragment of a conceptual model representing the worldview of a possible parking lot management system ([see more](http://www.menthor.net/parking-lot.html)):
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/1640366_orig.png)
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/9801115_orig.png)
 
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/3077875_orig.png)
+**EX3:** UFO-S fragment focused on service offering ([see more](http://www.menthor.net/ufo-s.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4586621_orig.png)
+
+**EX4:** Fragment of a conceptual model about the human genome ([see more](http://www.menthor.net/cshg.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/3610560_orig.png)
