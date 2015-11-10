@@ -13,7 +13,7 @@
 ### Definition
 The **«Quantity»** construct is used to represent **rigid** concepts that provide an **identity principle** for their instances. A «Quantity» represent uncountable things, like Water, Clay, or Beer. It represents a maximally topologically connected amount of matter. Quantities only have other quantities as parts (see the [SubQuantityOf]() relation for more details about members of collections). 
 
-Find some examples of concepts characterized as quantities below:
+Here are some examples:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-examples.png)
 
