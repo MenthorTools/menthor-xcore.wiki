@@ -46,10 +46,4 @@ Be careful not to confuse Quantities and Qualities.
 
 ### Examples
 
-**EX1:** Fragment from the a conceptual model about the human genome ([see more](http://www.menthor.net/cshg.html)):
-
-![](http://www.menthor.net/uploads/4/6/7/4/46744983/8075130_orig.png)
-
-**EX2:** Fragment from the OntoUML Org Ontology (O3) ([see more](http://www.menthor.net/o3.html)):
-
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/kind_example_o3.png)
+To be added...
