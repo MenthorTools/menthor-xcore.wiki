@@ -11,17 +11,22 @@
 **Abstract:** No restriction (default: false)<br>
 
 ### Definition
-The **«Quantity»** construct is used to represent **rigid** concepts that provide an **identity principle** for their instances. A «Quantity» represent uncountable things, like Water, Clay, or Beer. It represents a maximally topologically connected amount of matter. Quantities only have other quantities as parts (see the [SubQuantityOf]() relation for more details about members of collections).
+The **«Quantity»** construct is used to represent **rigid** concepts that provide an **identity principle** for their instances. A «Quantity» represent uncountable things, like Water, Clay, or Beer. It represents a maximally topologically connected amount of matter. Quantities only have other quantities as parts (see the [SubQuantityOf]() relation for more details about members of collections). 
 
 Find some examples of concepts characterized as quantities below:
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-examples.png)
+
+An easy way to decide whether a concept is a quantity or not, as yourself this: if you physically divide an instance of 'x' in two parts, are the resulting individuals two new instances of x? What if you divide another 5 or 10 times? If the answer is always yes, 'x' is a Quantity. To exemplify, let's think about an pile of sand. If you divide the pile in two, you now have to new piles of sand, right? What if you do that again for each remaining part? We would have 4 piles of sand.
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Tannin_heap.jpeg)
 
 As the other identity provider stereotypes (Kind, Collective, Relator and Mode), a Quality can be specialized by subkinds, phases and roles, as well as generalized by mixins and categories.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-application-1.png)
 
 Be careful not to confuse Quantities and Qualities.
+
 ### Constraints
 **C1:** A «Quantity» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
