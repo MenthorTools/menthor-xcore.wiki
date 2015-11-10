@@ -32,14 +32,14 @@ Be careful not to confuse Quantities and Qualities.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-1.png)
 
-**C2:** A «Quantity» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type.
+**C2:** A «Quantity» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-types.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-2.png)
 
 **C3:** A «Quantity» cannot have types that aggregate individuals with different identity principles  («Category», «RoleMixin» and «Mixin») as its direct or indirect subtypes. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-3.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-4.png)
 
 **C4:** As a rigid type, a «Quantity» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-4.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-3.png)
