@@ -14,6 +14,12 @@
 
 The **«Collective»** construct is used to represent **rigid** concepts that provide an **identity principle** for their instances. The main characteristic of a «Collective» is that it has an homogenous internal structure, i.e., all parts are perceived in the same way by the whole (see the [MemberOf]() relation for more details about members of collections).
 
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/collective-examples.png)
+
+
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-application-1.png) 
+
 ### Constraints
 **C1:** A «Collective» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
