@@ -13,19 +13,28 @@
 ### Definition
 The **«Quantity»** construct is used to represent **rigid** concepts that provide an **identity principle** for their instances. A «Quantity» represent uncountable things, like Water, Clay, or Beer. It represents a maximally topologically connected amount of matter. Quantities only have other quantities as parts (see the [SubQuantityOf]() relation for more details about members of collections).
 
+Find some examples of concepts characterized as quantities below:
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-examples.png)
+
+As the other identity provider stereotypes (Kind, Collective, Relator and Mode), a Quality can be specialized by subkinds, phases and roles, as well as generalized by mixins and categories.
+
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-application-1.png)
+
+Be careful not to confuse Quantities and Qualities.
 ### Constraints
 **C1:** A «Quantity» cannot have an identity provider («Kind», «Collective», «Quantity», «Relator», «Mode» and «Quantity») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-1.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-1.png)
 
 **C2:** A «Quantity» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type.
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-2.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-2.png)
 
 **C3:** A «Quantity» cannot have types that aggregate individuals with different identity principles  («Category», «RoleMixin» and «Mixin») as its direct or indirect subtypes. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-3.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-3.png)
 
 **C4:** As a rigid type, a «Quantity» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
-![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-forbidden-4.png)
+![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-4.png)
