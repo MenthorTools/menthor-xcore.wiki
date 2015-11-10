@@ -42,3 +42,13 @@ As the other identity provider stereotypes (Kind, Collective, Relator and Mode),
 **C4:** As a rigid type, a «Collective» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/collective-forbidden-4.png)
+
+### Examples
+
+**EX1:** Fragment from the a conceptual model about the human genome ([see more](http://www.menthor.net/cshg.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/8075130_orig.png)
+
+**EX2:** Fragment from the Normative Acts Ontology ([see more](http://www.menthor.net/normative-acts.html)):
+
+![](http://www.menthor.net/uploads/4/6/7/4/46744983/4465199_orig.png)
