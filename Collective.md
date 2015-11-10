@@ -19,7 +19,7 @@ The **«Collective»** construct is used to represent **rigid** concepts that pr
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/collective-forbidden-1.png)
 
-**C2:** A «Collective» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-type.
+**C2:** A «Collective» cannot have types that inherit identity («Subkind», «Role» and «Phase») as its direct or indirect super-types.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/collective-forbidden-2.png)
 
