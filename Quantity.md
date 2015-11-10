@@ -43,3 +43,5 @@ Be careful not to confuse Quantities and Qualities.
 **C4:** As a rigid type, a «Quantity» cannot have any anti-rigid type («Role», «RoleMixin» and «Phase») as its direct or indirect super-type. 
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/quantity-forbidden-3.png)
+
+### Usage
