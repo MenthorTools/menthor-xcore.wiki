@@ -16,7 +16,7 @@ The **«Collective»** construct is used to represent **rigid** concepts that pr
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/collective-examples.png)
 
-
+As the other identity provider stereotypes (Kind, Collective, Relator and Mode), a Quality can be specialized by subkinds, phases and roles, as well as generalized by mixins and categories.
 
 ![](https://github.com/MenthorTools/ontouml/blob/master/docs/img/relator-application-1.png) 
 
